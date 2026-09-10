@@ -1,6 +1,6 @@
 # eDB
 
-eDB â€” Embedded Multi-Model Database
+eDB — Embedded Multi-Model Database
 
 This wiki is a maintained navigation layer for [embeddedos-org/eDB](https://github.com/embeddedos-org/eDB). Source files on the `master` default branch remain authoritative for code, commands, policies, and release behavior.
 

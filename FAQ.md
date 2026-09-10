@@ -2,7 +2,7 @@
 
 ## What is `eDB`?
 
-eDB â€” Embedded Multi-Model Database
+eDB — Embedded Multi-Model Database
 
 ## Which branch does this wiki describe?
 

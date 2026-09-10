@@ -2,7 +2,7 @@
 
 ## Repository purpose
 
-eDB â€” Embedded Multi-Model Database
+eDB — Embedded Multi-Model Database
 
 ## First steps
 
